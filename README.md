@@ -18,24 +18,23 @@ You don't need GitHub to install plugins:
 
 ---
 
-## For Plugin Developers (Submit Your Plugin)
+## For Plugin Developers (Build & Submit Your Plugin)
 
-Want your camera connector listed inside ArgusView's Community Plugins browser?
+Want to build a connector (Ring, UniFi Protect, Google Nest, Wyze, Eufy, etc.) and have it listed right inside ArgusView's Community Plugins browser?
 
-1. **Build your plugin** using the ArgusView Plugin SDK (`manifest.json` + `index.cjs` packed into a `.avplugin` archive).
-2. **Publish a GitHub Release** on your plugin's repository with the `.avplugin` file attached, and compute its SHA-256 checksum:
+- **Start here:** Read [**`BUILD_A_PLUGIN.md`**](BUILD_A_PLUGIN.md) for the full step-by-step developer guide.
+- **SDK & Starter Template:** Everything you need is in [`sdk/`](sdk/) (`index.d.ts`, `starter-template/`, local test `harness.mjs`, and 1-command `pack-plugin.mjs`).
+- **Submission Checklist:** See [`CONTRIBUTING.md`](CONTRIBUTING.md) to open a Pull Request adding your plugin to [`plugins.json`](plugins.json).
+
+### Quick Summary
+1. **Build your plugin** from [`sdk/starter-template/`](sdk/starter-template/) and test it with `node sdk/harness.mjs ./your-plugin`.
+2. **Pack it & get its SHA-256 checksum** in one command:
    ```sh
-   # Windows PowerShell
-   (Get-FileHash .\my-plugin.avplugin -Algorithm SHA256).Hash.ToLower()
-
-   # macOS / Linux
-   shasum -a 256 my-plugin.avplugin
+   node sdk/pack-plugin.mjs ./your-plugin
    ```
-3. **Open a Pull Request** to this repo adding your entry to [`plugins.json`](plugins.json).
+3. **Upload the `.avplugin` file** to a GitHub Release on your plugin repo, then **open a Pull Request** adding your entry to [`plugins.json`](plugins.json).
    - GitHub Actions automatically runs `node scripts/validate.mjs` to validate your entry, URLs, and checksum format.
    - Once reviewed and merged into `main`, your plugin appears automatically in ArgusView's in-app browser and on the live GitHub Pages site — no ArgusView app update required!
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission checklist and guidelines.
 
 ---
 
