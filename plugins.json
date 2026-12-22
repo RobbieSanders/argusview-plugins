@@ -12,7 +12,7 @@
       "tags": ["Local LAN", "Live HD/SD", "Events & Clips"],
       "downloadUrl": "./downloads/vivint.avplugin",
       "sha256": "77c50f0389656f897a613480f89bcba381fe779b7ba11f025d7234f0822edd2d",
-      "repoUrl": "https://github.com/RobbieSanders/vintlens",
+      "repoUrl": "https://github.com/RobbieSanders/argusview-plugins",
       "unofficial": true
     }
   ]
