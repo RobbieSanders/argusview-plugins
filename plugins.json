@@ -6,12 +6,12 @@
       "id": "vivint",
       "name": "Vivint Connector",
       "brand": "Vivint",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Community",
       "summary": "Connect your local Vivint cameras for live multi-camera viewing, offline local AI detection, TimeShift DVR, and alert popups.",
       "tags": ["Local LAN", "Live HD/SD", "Events & Clips"],
       "downloadUrl": "./downloads/vivint.avplugin",
-      "sha256": "7afc78e696405d6b5d30c99e4ec077145584ae2bec509093858760b219f12ad7",
+      "sha256": "9e7c71cab106003749f70ddf92cfc13a1d2c3575fcea55be704209a776742a6d",
       "repoUrl": "https://github.com/RobbieSanders/argusview-plugins",
       "unofficial": true
     }
