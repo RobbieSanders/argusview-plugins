@@ -1,0 +1,19 @@
+{
+  "appName": "ArgusView",
+  "appDownloadUrl": "https://github.com/RobbieSanders/vintlens/releases",
+  "plugins": [
+    {
+      "id": "vivint",
+      "name": "Vivint Connector",
+      "brand": "Vivint",
+      "version": "1.0.0",
+      "author": "Community",
+      "summary": "Connect your local Vivint cameras for live multi-camera viewing, offline local AI detection, TimeShift DVR, and alert popups.",
+      "tags": ["Local LAN", "Live HD/SD", "Events & Clips"],
+      "downloadUrl": "./downloads/vivint.avplugin",
+      "sha256": "77c50f0389656f897a613480f89bcba381fe779b7ba11f025d7234f0822edd2d",
+      "repoUrl": "https://github.com/RobbieSanders/vintlens",
+      "unofficial": true
+    }
+  ]
+}
