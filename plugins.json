@@ -1,6 +1,6 @@
 {
   "appName": "ArgusView",
-  "appDownloadUrl": "https://github.com/RobbieSanders/vintlens/releases",
+  "appDownloadUrl": "https://github.com/RobbieSanders/argusview-releases/releases",
   "plugins": [
     {
       "id": "vivint",
